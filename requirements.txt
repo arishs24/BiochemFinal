@@ -7,6 +7,7 @@ requests>=2.31.0
 beautifulsoup4>=4.12.0
 chembl-webresource-client>=0.10.8
 streamlit>=1.28.0
+rdkit-pypi
 # Note: RDKit must be installed via conda:
 # conda install -c conda-forge rdkit
 
